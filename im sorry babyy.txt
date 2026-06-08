@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry For Everything Ammu 🥺🫶🏻❤️💋🫀🌍💍🔐</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff0000,#8b0000);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:white;
+}
+
+.container{
+    max-width:1100px;
+    margin:40px auto;
+    background:rgba(255,255,255,0.12);
+    padding:40px;
+    border-radius:30px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.4);
+    text-align:center;
+    backdrop-filter: blur(10px);
+}
+
+.heart{
+    font-size:80px;
+    animation:beat 1.2s infinite;
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+h1{
+    margin-top:10px;
+    font-size:3rem;
+}
+
+p{
+    font-size:1.1rem;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+button{
+    padding:15px 30px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:red;
+    font-size:18px;
+    cursor:pointer;
+    margin:10px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* GALLERY */
+.gallery-title{
+    margin-top:40px;
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:12px;
+}
+
+.gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+    border:2px solid white;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* AUDIO */
+audio{
+    display:none;
+}
+
+/* FLOATING HEARTS */
+.floating-heart{
+    position:fixed;
+    bottom:-20px;
+    font-size:22px;
+    animation:floatUp 8s linear infinite;
+}
+
+@keyframes floatUp{
+    to{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="heart">❤️</div>
+
+    <h1>I'm Sorry My Wifeyyy 🥺🫶🏻❤️💋🫀🌍💍🔐</h1>
+
+    <p>
+        உன் மனதை காயப்படுத்திய என் தவறுகளுக்கு
+மன்னிப்பு கேட்கும் என் இதயம் இன்று உன் முன் நிற்கிறது…🥺🫶🏻❤️💋🫀🌍💍🔐
+
+என் வார்த்தைகள் சில நேரம் உன்னை வதைத்திருக்கலாம்
+என் செயல்கள் சில நேரம் உன் கண்ணீராக மாறியிருக்கலாம்
+அதை நினைக்கும் ஒவ்வொரு நொடியும்
+என் உள்ளம் அமைதியை இழக்கிறது…🥺🫶🏻❤️💋🫀🌍💍🔐
+
+நீ என் வாழ்க்கையின் அழகு
+நீ என் நாள்களின் அர்த்தம்
+நீ இல்லாமல் நான் வெறும் வெறுமை தான்
+
+உன் சிரிப்பு காயமடைந்த அந்த நாட்களை
+என் நினைவுகள் மன்னிக்க மறுக்கின்றன
+ஆனால் என் காதல் மட்டும் உன்னை இன்னும் அதிகமாக நேசிக்கிறது…🥺🫶🏻❤️💋🫀🌍💍🔐
+
+இன்று என் அகந்தை இல்லை
+இன்று என் தவறுகளுக்கு காரணங்கள் இல்லை
+இன்று உன் மனதை மட்டுமே காக்கும் ஒரு ஆண் நான்…🥺🫶🏻❤️💋🫀🌍💍🔐
+
+என்னை மன்னித்துவிடு என் உயிரே
+உன் காதலை மீண்டும் பெற
+என் வாழ்க்கை முழுவதும்
+நான் உன்னை இன்னும் அதிகமாக நேசிக்கிறேன்…🥺🫶🏻❤️💋🫀🌍💍🔐
+
+நீ என் இதயம் 🥺🫶🏻❤️💋🫀🌍💍🔐
+நீ என் உயிர் 🥺🫶🏻❤️💋🫀🌍💍🔐
+நீ இல்லாமல் நான் இல்லை 🥺🫶🏻❤️💋🫀🌍💍🔐
+
+    </p>
+
+    <button onclick="playMusic()">🎵 Play Our Song</button>
+
+    <audio id="song">
+        <source src="our-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- 20 PHOTOS SECTION -->
+    <h2 class="gallery-title">📸 Our 20 Beautiful Memories</h2>
+
+    <div class="gallery">
+        <img src="photo1.jpg">
+        <img src="photo2.jpg">
+        <img src="photo3.jpg">
+        <img src="photo4.jpg">
+        <img src="photo5.jpg">
+        <img src="photo6.jpg">
+        <img src="photo7.jpg">
+        <img src="photo8.jpg">
+        <img src="photo9.jpg">
+        <img src="photo10.jpg">
+        <img src="photo11.jpg">
+        <img src="photo12.jpg">
+        <img src="photo13.jpg">
+        <img src="photo14.jpg">
+        <img src="photo15.jpg">
+        <img src="photo16.jpg">
+        <img src="photo17.jpg">
+        <img src="photo18.jpg">
+        <img src="photo19.jpg">
+        <img src="photo20.jpg">
+    </div>
+
+</div>
+
+<script>
+function playMusic(){
+    document.getElementById("song").play();
+}
+
+function createHeart(){
+    const heart=document.createElement("div");
+    heart.classList.add("floating-heart");
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(18+Math.random()*25)+"px";
+    heart.style.animationDuration=(5+Math.random()*5)+"s";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>heart.remove(),10000);
+}
+
+setInterval(createHeart,400);
+</script>
+
+</body>
+</html>
